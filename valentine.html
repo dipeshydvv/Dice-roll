@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine</title>
+    <link rel="stylesheet" href="valentine.css">
+</head>
+<body onload="handleLoad()">
+    <div id="Section-1" class="card-section">
+        <h1>Love, Will you be my Valentine 😘</h1>
+        <button onclick="HandelYes(event)">Yes
+            
+        </button>
+        <Button id="nobtn" onclick="handleNo(event)">No</Button>
+
+        <p id="text">ये इश्क़ नहीं आसाँ इतना ही समझ लीजे <br>
+            इक आग का दरिया है और डूब के जाना है
+            </p>
+    </div>
+    <div id="Section-2" class="card-section 2"> 
+        <h2>Congratulations! You are my Valentine ❤️</h2> <br> <br>
+        <H3>I Love you</H3><br>
+        <p>You made best decision of your life</p>
+    </div>
+   
+
+<script>
+    let arr=[
+        "Try Again",
+        "Koshish krta reh",
+        "Ab toh haa krde ","No pe click mt krna ma ksm hai tko",
+        "Ab mei nhi aata tu hi aa"
+    ];
+   
+
+
+
+    function HandelYes(event){
+       
+         document.getElementById("Section-1").style.display="none";
+         document.getElementById("Section-2").style.display = "block";
+    }
+    function handleNo(event){
+        let targetElement=event.target;
+       let maxX=window.innerWidth - targetElement.offsetWidth;
+       let maxY=window.innerHeight - targetElement.offsetHeight;
+
+       let newX=Math.floor(Math.random()*maxX);
+       let newY=Math.floor(Math.random()*maxX);
+
+
+targetElement.style.left=newX+ "px";
+targetElement.style.top=newY+ "px";
+
+let n=arr.length -1;
+
+    let randomIndex=Math.floor(Math.random()*n);
+
+
+    let randomText=arr[randomIndex];
+    
+     document.getElementById("text").innerText=randomText
+  }
+    function handleLoad() {
+        document.getElementById("Section-2").style.display = "none";
+        document.getElementById("Section-1").style.display = "block";
+    }
+</script>
+
+
+</body>
+
+
+
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Section -1">
+        <H1> <marquee>Live News Going On</marquee></H1>
+        <H1 id="HeadLines" onclick="RefreshNews()"> The HeadLines Will Appear Here</H1>
+        <p>
+Lorem ipsum dolor, sit amet consectetur adipisicing elit. In, accusamus! Voluptates sapiente, quisquam provident minus adipisci porro consectetur repellat. Voluptates aut suscipit minus, illum ad praesentium itaque officia magnam sit!
+        </p>
+
+        <button onclick="HandleStop()">Stop</button>
+    </div>
+    
+
+
+
+    <script>
+
+let HeadLine=["1.-Bangladesh polls LIVE: Received some unexpected reports across country, says Tarique Rahman",
+    "2-'Will strengthen Make in India': PM Modi hails India-US trade deal.",
+    "3-Broken barricades, dark road: How a routine sewer dig killed man in Delhi",
+    "4-Bihar MP Pappu Yadav arrested in 1995 forgery case amid midnight drama."
+    ];
+let index=0;
+function RefreshNews(){
+  
+    document.getElementById("HeadLines").innerText = HeadLine[index];
+    index++;
+
+   
+   index=index%HeadLine.length;
+   
+};
+
+
+let y= setInterval(()=>{
+    RefreshNews();
+},3000);
+
+
+let x=setInterval(()=>{
+console.log("Hello");
+},2000);
+
+function HandleStop(){
+    clearInterval(x);
+};
+    </script>
+</body>
+</html>

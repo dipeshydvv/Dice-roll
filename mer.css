@@ -1,0 +1,56 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+h1{
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+img{
+    display: block;
+    margin: 20px auto;
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+}
+h3{
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+h3.pop{
+    animation-name: myAnimation;
+    animation-duration: 4s;
+    animation-delay: 2ms;
+}
+.pop-text {
+   
+    transform: scale(0); 
+    opacity: 0;
+   
+    animation: pop 0.5s ease-out forwards; 
+  }
+  
+
+  @keyframes pop {
+    0% {
+      transform: scale(0);
+      opacity: 0;
+    }
+    50% {
+    
+      transform: scale(1.2); 
+      opacity: 1;
+    }
+    100% {
+      /* At 100%, bring it back down to the normal size */
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
